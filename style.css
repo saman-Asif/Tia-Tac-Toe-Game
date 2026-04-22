@@ -1,0 +1,102 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+h1{
+    color: antiquewhite;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+body{
+    background-color: rgb(100, 55, 55);
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+padding: 20px;
+}
+.container{
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap: 20px;
+}
+.boxes{
+width: 90vw;
+max-width: 320px;
+display: grid;
+grid-template-rows: repeat(3,1fr);
+grid-template-columns: repeat(3,1fr);
+aspect-ratio: 1/1;
+gap: 10px;
+}
+#box{
+    border-radius: 1rem;
+    background-color: rgb(228, 198, 203);
+    border: none;
+    font-size: 3.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    aspect-ratio: 1/1;
+    font-weight: bold;
+    color: #4b2e2e;
+    box-shadow: 0 5px 15p;
+}
+#resetBtn{
+    padding: 1rem 2rem;
+    background-color: rgb(54,11,11);
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    margin-top: 15px;
+}
+#resetBtn:hover{
+    background-color: #330d0d;
+    transform: scale(1.05);
+}
+#newBtn:hover{
+    background-color: #330d0d;
+    transform: scale(1.05);
+}
+#newBtn{
+    padding: 1rem;
+    background-color: rgb(54, 11, 11);
+    color: white;
+    border-radius: 1rem;
+    border: none;
+cursor: pointer;
+    transition: 0.3s;
+    font-size: 1.2rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+#msg{
+    color: beige;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.hide{ 
+    display: none;
+}
+@media(max-width:400px){
+    h1{
+        font-size: 1.5rem;
+        margin-top: 10px;
+    }
+    .boxes{
+        max-width: 280px;
+
+    }
+}
+
